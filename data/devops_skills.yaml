@@ -1,0 +1,66 @@
+core:
+  - aws
+  - linux
+  - git
+  - python
+  - bash
+
+containers:
+  - docker
+  - kubernetes
+  - helm
+  - openshift
+
+ci_cd:
+  - jenkins
+  - github_actions
+  - gitlab_ci 
+
+iac:
+  - terraform
+  - ansible
+  - cloudformation
+  - packer  
+
+monitoring:
+  - prometheus
+  - grafana
+  - cloudwatch
+  - datadog
+
+cloudnative_Services:
+  - microservices
+  - service_mesh
+  - serverless  
+  - api_gateway   
+
+databases:
+  - mysql 
+  - postgresql
+  - mongodb
+  - redis
+  - dynamodb  
+
+networking:
+  - vpc   
+  - subnetting
+  - load_balancing
+  - dns
+  - cdn 
+  - firewall
+  - vpn
+  - tcp_ip
+  - http_https
+  - nessus
+  - wireshark
+  - nmap
+
+security: 
+  - iam
+  - encryption
+  - compliance  
+  - vault 
+
+logging:
+  - elk_stack 
+  - fluentd
