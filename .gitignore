@@ -11,3 +11,9 @@ venv/
 # Reports
 *.json
 *.pdf
+
+# Environment variables
+.env
+
+# Local data storage
+data/job_store.json
